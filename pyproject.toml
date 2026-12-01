@@ -24,7 +24,7 @@ pytest = ">=7.4.3,<10.0.0"
 tox = "^4.11.3"
 freezegun = "^1.5.2"
 pytest-django = "^4.7.0"
-importlib-metadata = "^6.8.0"
+importlib-metadata = ">=6.8,<10.0"
 
 [build-system]
 requires = ["poetry-core"]
