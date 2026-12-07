@@ -214,19 +214,19 @@ bcrypt = ["bcrypt"]
 
 [[package]]
 name = "django-ipware"
-version = "8.0.0"
+version = "9.0.1"
 description = "A Django application to retrieve a client's real IP address."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "django_ipware-8.0.0-py3-none-any.whl", hash = "sha256:63e9e589aa58c37fbcd3f7624d18a08e69d95b03c84bab7e5ad2a12b03f8c4ec"},
-    {file = "django_ipware-8.0.0.tar.gz", hash = "sha256:377cc7926ea377d8f544511b019cd32b28060e1c9caa3d0c43c3e5e923560f33"},
+    {file = "django_ipware-9.0.1-py3-none-any.whl", hash = "sha256:18700e9f116ccf6ea761931a16695fbf2db154a498de63332cce350a64632a9e"},
+    {file = "django_ipware-9.0.1.tar.gz", hash = "sha256:3087d933d4158e64a7b0463b74ed39cd2dadb36efc3eac0bbdc72fb39c7acd43"},
 ]
 
 [package.dependencies]
 django = ">=5.2"
-python-ipware = ">=4.1.0,<5"
+python-ipware = ">=5.0.0,<6"
 
 [package.extras]
 dev = ["build", "coverage[toml]", "ruff (==0.16.8)", "twine"]
@@ -564,14 +564,14 @@ filelock = ">=3.16.1"
 
 [[package]]
 name = "python-ipware"
-version = "4.1.1"
+version = "5.0.1"
 description = "A Python package to retrieve a client's real IP address."
 optional = false
 python-versions = ">=3.9"
 groups = ["main"]
 files = [
-    {file = "python_ipware-4.1.1-py3-none-any.whl", hash = "sha256:52eedd4cb7bb9e1bb6b9dd92db974e729fe54be22e1389703e21c60344b9f039"},
-    {file = "python_ipware-4.1.1.tar.gz", hash = "sha256:fd6102058e74c29112b4376f8abbae718852c95f8de6965801de88ca9780d22f"},
+    {file = "python_ipware-5.0.1-py3-none-any.whl", hash = "sha256:fd063d38eb414b5c39d7c1a7d58d444ce51ac3c59c387fb1c17132944d8a6179"},
+    {file = "python_ipware-5.0.1.tar.gz", hash = "sha256:7bfc43b90f81b2942cef586efc4491cbc5c4e8d8781e568a461e9e8342e7d683"},
 ]
 
 [package.extras]
@@ -978,4 +978,4 @@ type = ["pytest-mypy"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10,<3.15"
-content-hash = "785867af881a2322933d4ee7a502eaf42dcd0886c4e3be1b5b33279125092691"
+content-hash = "5f6c080670601ae8c9c2ff92696f19b2bc08c72733c06389fd4c4d43d133b061"
